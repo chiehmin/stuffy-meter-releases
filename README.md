@@ -3,7 +3,7 @@
 > **Just got a Stuffy Meter? Start here to set up your device:**
 >
 > - **English:** **[Quickstart Guide](https://github.com/chiehmin/stuffy-meter-releases/wiki/Quickstart)** · [Wiki Home](https://github.com/chiehmin/stuffy-meter-releases/wiki)
-> - **繁體中文**： **[快速入門指南](https://github.com/chiehmin/stuffy-meter-releases/wiki/快速入門指南)** · [說明首頁](https://github.com/chiehmin/stuffy-meter-releases/wiki/首頁)
+> - **繁體中文**：**[快速入門指南](https://github.com/chiehmin/stuffy-meter-releases/wiki/快速入門指南)** · [說明首頁](https://github.com/chiehmin/stuffy-meter-releases/wiki/首頁)
 > - **Already on Wi-Fi?** Open **[cmwang.dev/stuffy-meter/discovery/](https://cmwang.dev/stuffy-meter/discovery/)** on the same network to find your monitor and open its dashboard automatically.
 > - **Flashing or recovering over USB-C?** Open **[cmwang.dev/stuffy-meter/flash/](https://cmwang.dev/stuffy-meter/flash/)** in Chrome or Edge to install the latest factory image in 2 clicks (no Python or drivers needed).
 > - **Product Page:** **[cmwang.dev/stuffy-meter](https://cmwang.dev/stuffy-meter)**

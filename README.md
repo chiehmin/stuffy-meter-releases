@@ -5,6 +5,7 @@
 > - **English:** **[Quickstart Guide](https://github.com/chiehmin/stuffy-meter-releases/wiki/Quickstart)** · [Wiki Home](https://github.com/chiehmin/stuffy-meter-releases/wiki)
 > - **繁體中文**： **[快速入門指南](https://github.com/chiehmin/stuffy-meter-releases/wiki/快速入門指南)** · [說明首頁](https://github.com/chiehmin/stuffy-meter-releases/wiki/首頁)
 > - **Already on Wi-Fi?** Open **[cmwang.dev/stuffy-meter/discovery/](https://cmwang.dev/stuffy-meter/discovery/)** on the same network to find your monitor and open its dashboard automatically.
+> - **Flashing or recovering over USB-C?** Open **[cmwang.dev/stuffy-meter/flash/](https://cmwang.dev/stuffy-meter/flash/)** in Chrome or Edge to install the latest factory image in 2 clicks (no Python or drivers needed).
 > - **Product Page:** **[cmwang.dev/stuffy-meter](https://cmwang.dev/stuffy-meter)**
 
 Official firmware releases, 3D-printable enclosures, and user guides for the
@@ -53,6 +54,10 @@ then on.
 
 <details>
 <summary><strong>Advanced: flashing a blank or erased board over USB-C</strong></summary>
+
+**Easiest (browser, zero install):** open **[cmwang.dev/stuffy-meter/flash/](https://cmwang.dev/stuffy-meter/flash/)** in Chrome or Edge, select **USB Edition (Board 3.2)** or **Battery Edition (Board 4.1)**, plug in USB-C, and click **Flash Firmware** (also includes a browser serial console, sensor self-test, and Wi-Fi provisioning).
+
+**CLI (`esptool`):**
 
 ```sh
 python3 -m esptool --chip esp32c3 write_flash 0x0 stuffy_meter_fw<version>_board<rev>_factory.bin

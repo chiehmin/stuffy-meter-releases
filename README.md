@@ -34,6 +34,7 @@ Download the latest release from the [Releases](https://github.com/chiehmin/stuf
 | `stuffy_meter_usb_{base,lid,lid_plain}.stl` | USB edition: 3D-printable enclosure (`_lid.stl` labeled for SLA/MJF/smooth plates; `_lid_plain.stl` unlabeled for FDM/textured PEI) |
 | `stuffy_meter_battery_{base,lid,lid_plain}.stl` | Battery edition: 3D-printable enclosure (`_lid.stl` labeled for SLA/MJF/smooth plates; `_lid_plain.stl` unlabeled for FDM/textured PEI) |
 | `stuffy_meter_monitoring_v<version>.tar.gz` | Prometheus + Grafana Docker Compose stack, pre-built dashboards & alert rules |
+| `stuffy_meter_icon_512.png`, `stuffy_meter_icon.svg` | Stuffy Meter logo & favicon (512×512 PNG for Telegram Bot `/setuserpic` or app avatars; flat vector SVG) |
 | `SHA256SUMS` | checksums: `shasum -a 256 -c SHA256SUMS` |
 
 ## Updates

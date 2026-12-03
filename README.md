@@ -31,11 +31,24 @@ Download the latest release from the [Releases](https://github.com/chiehmin/stuf
 | `stuffy_meter_fw<version>_board<rev>.bin` | updating a monitor with board rev `<rev>` (3.2 or 4.1) over Wi-Fi |
 | `stuffy_meter_fw<version>_board<rev>_factory.bin` | a new or erased board: the complete image, flashed over USB-C at `0x0` (erases settings) |
 | `manifest.json` | automatic updates: the version and image URLs |
-| `stuffy_meter_usb_{base,lid,lid_plain}.stl` | USB edition: 3D-printable enclosure (`_lid.stl` labeled for SLA/MJF/smooth plates; `_lid_plain.stl` unlabeled for FDM/textured PEI) |
-| `stuffy_meter_battery_{base,lid,lid_plain}.stl` | Battery edition: 3D-printable enclosure (`_lid.stl` labeled for SLA/MJF/smooth plates; `_lid_plain.stl` unlabeled for FDM/textured PEI) |
+| `stuffy_meter_enclosures.zip` | all 3D-printable enclosures organized by folder (`usb/`, `battery/`, `battery-msp1141/`) |
 | `stuffy_meter_monitoring_v<version>.tar.gz` | Prometheus + Grafana Docker Compose stack, pre-built dashboards & alert rules |
 | `stuffy_meter_icon_512.png`, `stuffy_meter_icon.svg` | Stuffy Meter logo & favicon (512×512 PNG for Telegram Bot `/setuserpic` or app avatars; flat vector SVG) |
 | `SHA256SUMS` | checksums: `shasum -a 256 -c SHA256SUMS` |
+
+## 3D-Printable Enclosures
+
+Browse, 3D-preview, or download individual `.stl` files directly by folder under **[`enclosures/`](enclosures/)** (also bundled as `stuffy_meter_enclosures.zip` in every release):
+
+| Folder | Edition / Display | Files |
+| --- | --- | --- |
+| **[`enclosures/usb/`](enclosures/usb/)** | **USB edition** (board rev `3.2`) | `stuffy_meter_usb_{base,lid,lid_plain}.stl` |
+| **[`enclosures/battery/`](enclosures/battery/)** | **Battery edition** (board rev `4.1`, stock upright display board) | `stuffy_meter_battery_{base,lid,lid_plain}.stl` |
+| **[`enclosures/battery-msp1141/`](enclosures/battery-msp1141/)** | **Battery edition** (board rev `4.1` + off-the-shelf **MSP1141** 8-pin 1.14" IPS module) | `stuffy_meter_battery_msp1141_{base,lid,lid_plain}.stl` |
+
+- **`*_lid.stl` (labeled):** includes `MODE` and `↻` markings — best for SLA/resin, MJF/SLS, or smooth build plates.
+- **`*_lid_plain.stl` (plain):** smooth, unlabeled top surface — recommended for home FDM printers on textured PEI build plates.
+- See [`enclosures/README.md`](enclosures/README.md) for print orientation and MSP1141 display-flip setup.
 
 ## Updates
 
